@@ -90,7 +90,7 @@
             <button type="tag" label="excellent" />
             <button type="tag" label="adv. stop line" /> <!-- https://wiki.openstreetmap.org/wiki/Tag:cycleway%3Dasl -->
             <button type="tag" label="right on red" /> <!-- https://wiki.openstreetmap.org/wiki/Red_turn -->
-            <button type="tag" label="early release light" /> <!-- https://wiki.openstreetmap.org/wiki/Key:traffic_signals:bicycle_early_release -->
+            <button type="tag" label="pre-release light" /> <!-- https://wiki.openstreetmap.org/wiki/Key:traffic_signals:bicycle_early_release -->
         </row>
         <row> <!-- drinking_water (named "well" for layout purposes) -->
             <button type="tag" label="well left" />

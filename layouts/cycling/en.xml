@@ -26,7 +26,7 @@
             <button type="tag" label="concrete" />
             <button type="page" label="next page" targetlayout="page3" />
         </row>
-        <row> <!-- marking viewpoints and nice sections of a route -->
+        <row> <!-- marking viewpoints and nice sections of a route, plus 3.4m as biggest value of the "width" row below -->
             <button type="tag" label="viewpoint" />
             <button type="tag" label="start nice" />
             <button type="tag" label="end nice" />
@@ -41,9 +41,9 @@
     </layout>
     <layout name="page3">
         <row> <!-- rare tags for surface on the same row as page 1 -->
-            <button type="page" label="1st page" targetlayout="root" />
             <button type="tag" label="paving stones" />
             <button type="tag" label="fine gravel" />
+            <button type="tag" label="bump" />
             <button type="page" label="next page" targetlayout="page4" />
         </row>
         <row> <!-- maxspeed row 1 and photo button-->
@@ -90,7 +90,7 @@
             <button type="tag" label="excellent" />
             <button type="tag" label="adv. stop line" /> <!-- https://wiki.openstreetmap.org/wiki/Tag:cycleway%3Dasl -->
             <button type="tag" label="right on red" /> <!-- https://wiki.openstreetmap.org/wiki/Red_turn -->
-            <button type="tag" label="pre-release light" /> <!-- https://wiki.openstreetmap.org/wiki/Key:traffic_signals:bicycle_early_release -->
+            <button type="tag" label="early release light" /> <!-- https://wiki.openstreetmap.org/wiki/Key:traffic_signals:bicycle_early_release -->
         </row>
         <row> <!-- drinking_water (named "well" for layout purposes) -->
             <button type="tag" label="well left" />
@@ -117,7 +117,6 @@
             <button type="tag" label="bench right" />
             <button type="tag" label="steps down" />
             <button type="tag" label="steps up" />
-            <button type="tag" label="bump" />
         </row>
     </layout>
 </layouts>

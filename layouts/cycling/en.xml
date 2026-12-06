@@ -13,10 +13,10 @@
             <button type="tag" label="track 5" />
         </row>
         <row> <!-- smoothness -->
-            <button type="tag" label="good" icon="cycling_icons/color_green.png" />
-            <button type="tag" label="intermediate" icon="cycling_icons/color_yellow.png" />
-            <button type="tag" label="bad" icon="cycling_icons/color_orange.png" />
-            <button type="tag" label="very bad" icon="cycling_icons/color_red.png" />
+            <button type="tag" label="good" icon="cycling_icons/color_bar_green.png" />
+            <button type="tag" label="intermediate" icon="cycling_icons/color_bar_yellow.png" />
+            <button type="tag" label="bad" icon="cycling_icons/color_bar_orange.png" />
+            <button type="tag" label="very bad" icon="cycling_icons/color_bar_red.png" />
         </row>
     </layout>
     <layout name="page2">
@@ -81,14 +81,14 @@
     </layout>
     <layout name="page5">
         <row> <!--motor_vehicle access values-->
-            <button type="tag" label="agricultural mv" />
             <button type="tag" label="forestry mv" />
+            <button type="tag" label="agricultural mv" />
             <button type="tag" label="no motor vehicle" />
             <button type="page" label="next page" targetlayout="page6" />
         </row>
         <row> <!-- special cases of smoothness, signage or paint -->
             <button type="tag" label="excellent" />
-            <button type="tag" label="advanced stopping line" /> <!-- https://wiki.openstreetmap.org/wiki/Tag:cycleway%3Dasl -->
+            <button type="tag" label="advanced stop line" /> <!-- https://wiki.openstreetmap.org/wiki/Tag:cycleway%3Dasl -->
             <button type="tag" label="right on red" /> <!-- https://wiki.openstreetmap.org/wiki/Red_turn -->
             <button type="tag" label="early release light" /> <!-- https://wiki.openstreetmap.org/wiki/Key:traffic_signals:bicycle_early_release -->
         </row>

@@ -13,10 +13,10 @@
             <button type="tag" label="track 5" />
         </row>
         <row> <!-- smoothness -->
-            <button type="tag" label="good" icon="cycling_3_rows_icons/green.png" />
-            <button type="tag" label="intermediate" icon="cycling_3_rows_icons/yellow.png" />
-            <button type="tag" label="bad" icon="cycling_3_rows_icons/orange.png" />
-            <button type="tag" label="very bad" icon="cycling_3_rows_icons/red.png" />
+            <button type="tag" label="good" icon="cycling_icons/green.png" />
+            <button type="tag" label="intermediate" icon="cycling_icons/yellow.png" />
+            <button type="tag" label="bad" icon="cycling_icons/orange.png" />
+            <button type="tag" label="very bad" icon="cycling_icons/red.png" />
         </row>
     </layout>
     <layout name="page2">
@@ -47,15 +47,15 @@
             <button type="page" label="next page" targetlayout="page4" />
         </row>
         <row> <!-- maxspeed row 1 and photo button-->
-            <button type="tag" label="30 km/h" icon="cycling_3_rows_icons/30.png" />
-            <button type="tag" label="40 km/h" icon="cycling_3_rows_icons/40.png" />
-            <button type="tag" label="50 km/h" icon="cycling_3_rows_icons/50.png" />
+            <button type="tag" label="30 km/h" icon="cycling_icons/30.png" />
+            <button type="tag" label="40 km/h" icon="cycling_icons/40.png" />
+            <button type="tag" label="50 km/h" icon="cycling_icons/50.png" />
             <button type="picture" icon="logo_camera" /> <!-- make photo button more easily accessible (app returns to root page after taking photo) -->
         </row>
         <row> <!-- maxspeed row 2 -->
-            <button type="tag" label="60 km/h" /> <!-- icons disabled for less common values to save space, icon="cycling_3_rows_icons/60.png" -->
-            <button type="tag" label="70 km/h" /> <!-- icon="cycling_3_rows_icons/70.png" -->
-            <button type="tag" label="80 km/h" /> <!-- icon="cycling_3_rows_icons/80.png" -->
+            <button type="tag" label="60 km/h" /> <!-- icons disabled for less common values to save space, icon="cycling_icons/60.png" -->
+            <button type="tag" label="70 km/h" /> <!-- icon="cycling_icons/70.png" -->
+            <button type="tag" label="80 km/h" /> <!-- icon="cycling_icons/80.png" -->
             <button type="tag" label="maxspeed end" />
         </row>
     </layout>
